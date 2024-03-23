@@ -1,4 +1,7 @@
 
+
+[java 중간정리.txt](https://github.com/gyurl/JAVA/files/14732100/java.txt)
+
 싱글톤 클래스만들기
 ①생성자를 private
 ②자신참조하는 private static 변수 만들기
