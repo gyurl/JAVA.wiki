@@ -1,3 +1,30 @@
+ *      class 클래스이름 extends 부모 implements l, l, l{
+	      static,final  타입 변수이름(속성들)
+
+ *      (접근제시어)public protected() private
+	      리턴타입 메소드(매개변수타입, 이름)
+	      ex) static, final,abstract  메소드1...
+         }
+
+1.   **`implements > 구현`**
+
+2. **`static > 정적(고정)`**
+
+3. **`abstract > 미완성(추상)`**
+
+
+>  클래스 > 추상클래스 > 인터페이스 
+
+###   Object(9) 
+>    **`clone, equals, toString, finalize, hashCode(), class Time implements Clonable, Time Date() SimpleDateFormat`**
+     
+
+### 컬렉션프레임웍 :
+*  List : 순서, 중복O : ArrayList, LinkedList, Vector, stack,Queue
+* Set : 순서X, 중복X add(..)> t/f : HashSet, TreeSet
+* map: (key, value)
+
+
 # 싱글톤 클래스만들기
 
 > **①생성자를 private**
