@@ -41,3 +41,4 @@ Class :
 (상속) class Child extends Parenats {
 
 }
+
